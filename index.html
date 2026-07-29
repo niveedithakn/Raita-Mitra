@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="kn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>🌾 ರೈತ ಮಿತ್ರ | Raita Mitra</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;500;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation will come here -->
+    <!-- ========================= -->
+    <!-- Navigation Bar -->
+    <!-- ========================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <!-- Logo -->
+            <div class="logo">
+                <h2>🌾 ರೈತ ಮಿತ್ರ</h2>
+            </div>
+
+            <!-- Menu -->
+            <ul class="nav-links">
+
+                <li><a href="#" id="nav-home">ಮುಖಪುಟ</a></li>
+
+                <li><a href="#" id="nav-weather">ಹವಾಮಾನ</a></li>
+
+                <li><a href="#" id="nav-market">ಮಾರುಕಟ್ಟೆ ಬೆಲೆ</a></li>
+
+                <li><a href="#" id="nav-schemes">ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು</a></li>
+
+                <li><a href="#" id="nav-fertilizer">ರಸಗೊಬ್ಬರ & ಬೀಜಗಳು</a></li>
+
+                <li><a href="#" id="nav-guide">ಕೃಷಿ ಮಾರ್ಗದರ್ಶಿ</a></li>
+
+                <li><a href="#" id="nav-contact">ಸಂಪರ್ಕ</a></li>
+
+            </ul>
+
+            <!-- Language -->
+
+            <div class="language">
+
+                <select id="language">
+
+                    <option value="kn">🇮🇳 ಕನ್ನಡ</option>
+
+                    <option value="en">🇬🇧 English</option>
+
+                </select>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- Hero Section will come here -->
+    <!-- ========================= -->
+    <!-- Hero Section -->
+    <!-- ========================= -->
+
+    <section id="hero">
+
+        <div class="hero-content">
+
+            <!-- Left Side -->
+
+            <div class="hero-text">
+
+                <h1 id="hero-title">
+                    🌾 ರೈತ ಮಿತ್ರ
+                </h1>
+
+                <h3 id="hero-tagline">
+                    ಕೃಷಿಗೆ ತಂತ್ರಜ್ಞಾನ, ರೈತನಿಗೆ ಬೆಂಬಲ
+                </h3>
+
+                <p id="hero-description">
+
+                    ರೈತ ಮಿತ್ರವು ಹವಾಮಾನ ಮಾಹಿತಿ, ಮಾರುಕಟ್ಟೆ ಬೆಲೆ,
+                    ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು, ರಸಗೊಬ್ಬರ ಮಾಹಿತಿ ಹಾಗೂ
+                    ಕೃಷಿ ಮಾರ್ಗದರ್ಶನವನ್ನು ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ ನೀಡುತ್ತದೆ.
+
+                </p>
+
+                <button class="hero-btn">
+                    🚀 ಸೇವೆಗಳನ್ನು ನೋಡಿ
+                </button>
+
+            </div>
+
+            <!-- Right Side -->
+
+            <div class="hero-image">
+                <img src="images/farmer.jpg" alt="Farmer">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- District Selection will come here -->
+    <!-- ========================= -->
+    <!-- District & Crop Selection -->
+    <!-- ========================= -->
+
+    <section id="selection">
+
+        <div class="selection-container">
+
+            <h2 id="selection-title">
+                📍 ನಿಮ್ಮ ಜಿಲ್ಲೆ ಮತ್ತು ಬೆಳೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ
+            </h2>
+
+            <p id="selection-subtitle">
+                ಸರಿಯಾದ ಕೃಷಿ ಮಾಹಿತಿಯನ್ನು ಪಡೆಯಲು ಕೆಳಗಿನ ವಿವರಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ.
+            </p>
+
+            <!-- District -->
+
+            <div class="input-group">
+
+                <label for="district">
+                    📍 ಜಿಲ್ಲೆ
+                </label>
+
+                <select id="district">
+
+                    <option>ಜಿಲ್ಲೆ ಆಯ್ಕೆಮಾಡಿ</option>
+
+                    <option>ಬಾಗಲಕೋಟೆ</option>
+                    <option>ಬಳ್ಳಾರಿ</option>
+                    <option>ಬೆಂಗಳೂರು ಗ್ರಾಮಾಂತರ</option>
+                    <option>ಬೆಂಗಳೂರು ನಗರ</option>
+                    <option>ಬೆಳಗಾವಿ</option>
+                    <option>ಬೀದರ್</option>
+                    <option>ಚಾಮರಾಜನಗರ</option>
+                    <option>ಚಿಕ್ಕಬಳ್ಳಾಪುರ</option>
+                    <option>ಚಿಕ್ಕಮಗಳೂರು</option>
+                    <option>ಚಿತ್ರದುರ್ಗ</option>
+                    <option>ದಕ್ಷಿಣ ಕನ್ನಡ</option>
+                    <option>ದಾವಣಗೆರೆ</option>
+                    <option>ಧಾರವಾಡ</option>
+                    <option>ಗದಗ</option>
+                    <option>ಹಾಸನ</option>
+                    <option>ಹಾವೇರಿ</option>
+                    <option>ಕಲಬುರಗಿ</option>
+                    <option>ಕೊಡಗು</option>
+                    <option>ಕೋಲಾರ</option>
+                    <option>ಕೊಪ್ಪಳ</option>
+                    <option>ಮಂಡ್ಯ</option>
+                    <option>ಮೈಸೂರು</option>
+                    <option>ರಾಯಚೂರು</option>
+                    <option>ರಾಮನಗರ</option>
+                    <option>ಶಿವಮೊಗ್ಗ</option>
+                    <option>ತುಮಕೂರು</option>
+                    <option>ಉಡುಪಿ</option>
+                    <option>ಉತ್ತರ ಕನ್ನಡ</option>
+                    <option>ವಿಜಯನಗರ</option>
+                    <option>ವಿಜಯಪುರ</option>
+                    <option>ಯಾದಗಿರಿ</option>
+
+                </select>
+
+
+
+            </div>
+
+            <!-- Crop -->
+
+            <div class="input-group">
+
+                <label for="crop">
+                    🌾 ಬೆಳೆ
+                </label>
+
+                <select id="crop">
+
+                    <option>ಬೆಳೆ ಆಯ್ಕೆಮಾಡಿ</option>
+
+                    <option>ಭತ್ತ</option>
+                    <option>ಅಡಿಕೆ</option>
+                    <option>ಮೆಕ್ಕೆಜೋಳ</option>
+                    <option>ತೆಂಗು</option>
+                    <option>ರಾಗಿ</option>
+                    <option>ಕಬ್ಬು</option>
+                    <option>ಹತ್ತಿ</option>
+                    <option>ಕಡಲೆಕಾಯಿ</option>
+
+                </select>
+
+            </div>
+
+            <!-- Button -->
+
+            <button class="continue-btn" onclick="openReport()">
+
+                🌱 ಮಾಹಿತಿ ಪಡೆಯಿರಿ
+
+            </button>
+
+            🌱 ಮಾಹಿತಿ ಪಡೆಯಿರಿ
+
+            </button>
+
+        </div>
+
+    </section>
+    <div class="service-card">
+
+        <i class="fas fa-store"></i>
+
+        <!-- Services will come here -->
+        <!-- =========<!-- Farmer Dashboard -->
+        <div class="service-card">
+
+            <i class="fas fa-cloud-sun"></i>
+
+            <h3>🌦️ ಹವಾಮಾನ</h3>
+
+            <p>
+                ನಿಮ್ಮ ಜಿಲ್ಲೆಯ ನೈಜ ಹವಾಮಾನ ಮಾಹಿತಿ ಪಡೆಯಿರಿ.
+            </p>
+
+        </div>
+
+
+        <!-- Our Services -->
+        <!-- ========================= -->
+
+        <!-- Weather Section -->
+
+
+        <div class="service-card">
+
+            <i class="fas fa-store"></i>
+
+            <h3>ಮಾರುಕಟ್ಟೆ ಬೆಲೆ</h3>
+
+            <p>
+                ಇಂದಿನ APMC ಮಾರುಕಟ್ಟೆ ಬೆಲೆ ತಿಳಿಯಿರಿ.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <i class="fas fa-landmark"></i>
+
+            <h3>ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು</h3>
+
+            <p>
+                ರೈತರಿಗೆ ಲಭ್ಯವಿರುವ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳನ್ನು ನೋಡಿ.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <i class="fas fa-seedling"></i>
+
+            <h3>ರಸಗೊಬ್ಬರ & ಬೀಜಗಳು</h3>
+
+            <p>
+                ಸರಿಯಾದ ರಸಗೊಬ್ಬರ ಮತ್ತು ಬೀಜಗಳ ಮಾಹಿತಿ.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <i class="fas fa-book-open"></i>
+
+            <h3>ಕೃಷಿ ಮಾರ್ಗದರ್ಶಿ</h3>
+
+            <p>
+                ಆಧುನಿಕ ಕೃಷಿ ವಿಧಾನಗಳನ್ನು ತಿಳಿಯಿರಿ.
+            </p>
+
+
+
+        </div>
+        <div class="service-card">
+
+            <i class="fas fa-microphone-alt"></i>
+
+            <h3>🎤 ಧ್ವನಿ ಸಹಾಯ</h3>
+
+            <h4>Voice Assistance</h4>
+
+            <p>
+                ಓದಲು ಕಷ್ಟವಾದ ರೈತರಿಗೆ ಧ್ವನಿ ಮೂಲಕ ಮಾಹಿತಿ ಮತ್ತು ಮಾರ್ಗದರ್ಶನ.
+                <br><br>
+                Voice guidance for farmers who prefer listening instead of reading.
+            </p>
+
+        </div>
+
+        </section>
+        <!-- ========================= -->
+        <!-- About Section -->
+        <!-- ========================= -->
+
+        <section id="about">
+
+            <div class="about-container">
+
+                <h2>🌾 ರೈತ ಮಿತ್ರ ಬಗ್ಗೆ</h2>
+
+                <h3>About Raita Mitra</h3>
+
+                <p>
+
+                    ರೈತ ಮಿತ್ರವು ರೈತರಿಗೆ ಸಹಾಯ ಮಾಡಲು ವಿನ್ಯಾಸಗೊಳಿಸಲಾದ
+                    ಸ್ಮಾರ್ಟ್ ಕೃಷಿ ವೇದಿಕೆಯಾಗಿದೆ.
+
+                    ಈ ವೆಬ್‌ಸೈಟ್ ಮೂಲಕ ಹವಾಮಾನ ಮಾಹಿತಿ,
+                    APMC ಮಾರುಕಟ್ಟೆ ಬೆಲೆ,
+                    ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು,
+                    ರಸಗೊಬ್ಬರ ಮತ್ತು ಬೀಜಗಳ ಮಾಹಿತಿ,
+                    ಕೃಷಿ ಮಾರ್ಗದರ್ಶನ ಹಾಗೂ
+                    ಧ್ವನಿ ಸಹಾಯವನ್ನು ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ ಪಡೆಯಬಹುದು.
+
+                </p>
+
+                <p>
+
+                    Raita Mitra is a smart agriculture platform that helps
+                    farmers by providing weather updates,
+                    market prices,
+                    government schemes,
+                    fertilizer and seed information,
+                    farming guidance,
+                    and voice assistance in one place.
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- About will come here -->
+
+        <!-- Contact will come here --><!-- ========================= -->
+        <!-- Contact Section -->
+        <!-- ========================= -->
+
+        <section id="contact">
+
+            <div class="contact-container">
+
+                <h2>📞 ಸಂಪರ್ಕ | Contact Us</h2>
+
+                <p>
+                    ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳು, ಸಲಹೆಗಳು ಅಥವಾ ಸಹಾಯಕ್ಕಾಗಿ ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ.
+                </p>
+
+                <div class="contact-card">
+
+                    <p>📍 <strong>ಜಿಲ್ಲೆ:</strong> ಶಿವಮೊಗ್ಗ, ಕರ್ನಾಟಕ</p>
+
+                    <p>📧 <strong>Email:</strong> raitamitra@gmail.com</p>
+
+                    <p>📱 <strong>ಮೊಬೈಲ್:</strong> +91 9876543210</p>
+
+                    <p>🕒 <strong>ಸಮಯ:</strong> ಬೆಳಿಗ್ಗೆ 9:00 - ಸಂಜೆ 6:00</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Footer will come here -->
+        <!-- ========================= -->
+        <!-- Footer -->
+        <!-- ========================= -->
+
+        <footer>
+
+            <h2>🌾 ರೈತ ಮಿತ್ರ</h2>
+
+            <p>
+                ರೈತರಿಗಾಗಿ ನಿರ್ಮಿಸಲಾಗಿದೆ ❤️
+            </p>
+
+            <p>
+                Made with ❤️ for Farmers
+            </p>
+
+            <hr>
+
+            <p>
+                © 2026 Raita Mitra | All Rights Reserved
+            </p>
+
+        </footer>
+
+        <script src="script.js"></script>
+
+</body>
+
+</html>

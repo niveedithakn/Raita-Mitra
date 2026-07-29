@@ -1,0 +1,638 @@
+html {
+    scroll-behavior: smooth;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* =========================
+   Basic Settings
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', 'Noto Sans Kannada', sans-serif;
+    background: #f4fff0;
+    color: #1b4332;
+}
+
+
+/* =========================
+   Navigation Bar
+========================= */
+
+header {
+    background: #2d6a4f;
+    padding: 15px 50px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.logo h2 {
+    color: white;
+    font-size: 28px;
+}
+
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+
+.nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+
+.nav-links li a:hover {
+    color: #d8f3dc;
+}
+
+
+/* Language Button */
+
+.language select {
+
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+
+}
+
+/* =========================
+   Hero Section
+========================= */
+#hero {
+
+    padding: 70px 80px;
+
+    background:
+        radial-gradient(circle at top right,
+            #b7e4c7,
+            #ffffff);
+
+}
+
+
+.hero-content {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+}
+
+
+.hero-text {
+
+    width: 50%;
+
+}
+
+
+.hero-text h1 {
+
+    font-size: 55px;
+    color: #2d6a4f;
+    margin-bottom: 15px;
+
+}
+
+
+.hero-text h3 {
+
+    font-size: 28px;
+    color: #40916c;
+    margin-bottom: 20px;
+
+}
+
+
+.hero-text p {
+
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 25px;
+
+}
+
+
+/* Button */
+
+.hero-btn {
+
+    background: #2d6a4f;
+    color: white;
+
+    border: none;
+    padding: 15px 35px;
+
+    font-size: 18px;
+    border-radius: 30px;
+
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+
+
+.hero-btn:hover {
+
+    background: #1b4332;
+    transform: translateY(-3px);
+
+}
+
+
+/* Farmer Image */
+
+.hero-image {
+
+    width: 40%;
+    text-align: center;
+
+}
+
+
+.hero-image img {
+
+    width: 100%;
+    max-width: 450px;
+
+    border-radius: 30px;
+
+    border: 8px solid white;
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+
+    transition: 0.4s;
+
+}
+
+
+.hero-image img:hover {
+
+    transform: scale(1.05);
+
+}
+
+/* =========================
+   District & Crop Selection
+========================= */
+
+#selection {
+
+    padding: 50px 80px;
+    background: #ffffff;
+    text-align: center;
+
+}
+
+
+.selection-container {
+
+    max-width: 800px;
+    margin: auto;
+
+}
+
+
+.selection-container h2 {
+
+    font-size: 32px;
+    color: #2d6a4f;
+    margin-bottom: 15px;
+
+}
+
+
+.selection-container p {
+
+    color: #555;
+    font-size: 17px;
+    margin-bottom: 30px;
+
+}
+
+
+/* Input boxes */
+
+.input-group {
+
+    margin: 20px auto;
+    text-align: left;
+    width: 60%;
+
+}
+
+
+.input-group label {
+
+    display: block;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #1b4332;
+
+}
+
+
+.input-group select {
+
+    width: 100%;
+    padding: 14px;
+
+    border-radius: 12px;
+    border: 2px solid #95d5b2;
+
+    font-size: 16px;
+
+    background: #f8fff5;
+
+    cursor: pointer;
+
+}
+
+
+/* Continue Button */
+
+.continue-btn {
+
+    margin-top: 25px;
+
+    padding: 15px 40px;
+
+    background: #40916c;
+    color: white;
+
+    border: none;
+    border-radius: 30px;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+.continue-btn:hover {
+
+    background: #1b4332;
+    transform: scale(1.05);
+
+}
+
+/* =========================
+   Services Section
+========================= */
+
+#services {
+
+    padding: 60px 80px;
+    background: #f4fff0;
+    text-align: center;
+
+}
+
+
+#services h2 {
+
+    font-size: 35px;
+    color: #2d6a4f;
+    margin-bottom: 40px;
+
+}
+
+
+/* Cards Container */
+
+.service-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+}
+
+
+/* Individual Card */
+
+.service-card {
+
+    background: white;
+
+    padding: 30px 20px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+
+    transition: 0.3s;
+
+}
+
+
+/* Hover Effect */
+
+.service-card:hover {
+
+    transform: translateY(-10px);
+
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+
+}
+
+
+/* Icons */
+
+.service-card i {
+
+    font-size: 40px;
+
+    color: #40916c;
+
+    margin-bottom: 20px;
+
+}
+
+
+.service-card h3 {
+
+    font-size: 22px;
+
+    color: #1b4332;
+
+    margin-bottom: 15px;
+
+}
+
+
+.service-card p {
+
+    color: #555;
+
+    line-height: 1.7;
+
+}
+
+/* =========================
+   About Section
+========================= */
+
+#about {
+
+    padding: 60px 80px;
+    background: white;
+    text-align: center;
+
+}
+
+
+.about-container {
+
+    max-width: 900px;
+    margin: auto;
+
+}
+
+
+#about h2 {
+
+    font-size: 35px;
+    color: #2d6a4f;
+    margin-bottom: 15px;
+
+}
+
+
+#about h3 {
+
+    color: #40916c;
+    font-size: 24px;
+    margin-bottom: 25px;
+
+}
+
+
+#about p {
+
+    font-size: 17px;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 20px;
+
+}
+
+
+/* =========================
+   Contact Section
+========================= */
+
+#contact {
+
+    padding: 60px 80px;
+    background: #d8f3dc;
+    text-align: center;
+
+}
+
+
+#contact h2 {
+
+    color: #1b4332;
+    font-size: 35px;
+
+}
+
+
+.contact-card {
+
+    background: white;
+
+    max-width: 500px;
+
+    margin: 30px auto;
+
+    padding: 25px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+
+}
+
+
+.contact-card p {
+
+    font-size: 18px;
+    margin: 15px;
+
+}
+
+
+/* =========================
+   Footer
+========================= */
+
+footer {
+
+    background: #1b4332;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 30px;
+
+}
+
+
+footer h2 {
+
+    font-size: 30px;
+    margin-bottom: 15px;
+
+}
+
+
+footer p {
+
+    margin: 10px;
+
+}
+
+footer p {
+
+    margin: 10px;
+
+}
+
+
+/* =========================
+   Mobile Responsive
+========================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        flex-direction: column;
+    }
+
+    .hero-text {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-image {
+        width: 80%;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .input-group {
+        width: 90%;
+    }
+
+}
+
+/* =========================
+   Farmer Report Page
+========================= */
+
+#report {
+
+    padding: 60px 80px;
+    background: #f4fff0;
+    text-align: center;
+
+}
+
+
+#report h2 {
+
+    color: #2d6a4f;
+    font-size: 35px;
+    margin-bottom: 40px;
+
+}
+
+
+.report-container {
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+
+    max-width: 1000px;
+    margin: auto;
+
+}
+
+
+.report-card {
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+
+    text-align: left;
+
+}
+
+
+.report-card h3 {
+
+    color: #1b4332;
+    font-size: 24px;
+    margin-bottom: 20px;
+
+}
+
+
+.report-card p {
+
+    color: #555;
+    font-size: 17px;
+    line-height: 1.8;
+
+}
